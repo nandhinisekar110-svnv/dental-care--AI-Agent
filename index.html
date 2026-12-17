@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dental Clinic — Healthy smiles, gentle care</title>
+    <meta
+      name="description"
+      content="Modern dental clinic offering gentle preventive care, teeth cleaning, root canal therapy, braces & aligners, teeth whitening, dental implants, and kids dentistry."
+    />
+    <meta property="og:title" content="Dental Clinic — Healthy smiles, gentle care" />
+    <meta
+      property="og:description"
+      content="Modern dental clinic offering gentle preventive care, teeth cleaning, root canal therapy, braces & aligners, teeth whitening, dental implants, and kids dentistry."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('dental-clinic-theme-v2');
+          if (saved === 'dark') {
+            document.documentElement.classList.add('dark');
+          } else {
+            document.documentElement.classList.remove('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-[#FFF8EF] text-[#382114] dark:bg-[#160d08] dark:text-[#FFF8EF] antialiased selection:bg-[#D6A66A]/35">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

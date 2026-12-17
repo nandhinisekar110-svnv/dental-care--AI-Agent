@@ -1,0 +1,6 @@
+{
+  "name": "Dental Clinic",
+  "description": "Healthy smiles, gentle care. Modern dental clinic offering preventive cleanings, root canals, orthodontics, whitening, implants, and pediatric dentistry.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
